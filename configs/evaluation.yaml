@@ -1,0 +1,16 @@
+information_cutoff:
+  convention: previous_business_day_2359_et
+  timezone: America/New_York
+splits:
+  train_end: 2015-12-31
+  validation_end: 2021-12-31
+  test_start: 2022-01-01
+  test_end: 2026-12-31
+walk_forward:
+  window: expanding
+  minimum_training_observations: 60
+  refit_every: 1
+  locked_test: true
+classification_metrics: [balanced_accuracy, macro_f1, log_loss, brier_score, per_class_recall]
+regression_metrics: [mae_bp, rmse_bp, directional_accuracy, interval_coverage, interval_width_bp]
+

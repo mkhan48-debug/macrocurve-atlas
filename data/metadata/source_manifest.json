@@ -1,0 +1,236 @@
+{
+  "coverage": {
+    "end_year": 2024,
+    "macro_revision_rows": 21268,
+    "policy_events": 256,
+    "start_year": 1994,
+    "treasury_curve_rows": 104078
+  },
+  "cutoff_convention": "23:59:59 ET on the prior business day",
+  "data_snapshot_id": "macrocurve-live-a1f46557ad80ef42",
+  "dataset_kind": "historical_point_in_time",
+  "limitations": [
+    "RTDSM quarterly vintage columns are conservatively timestamped at mid-quarter.",
+    "RTDSM monthly vintage columns are conservatively timestamped on day 15.",
+    "The consolidated Treasury archive used by this frozen experiment ends in 2024."
+  ],
+  "retrieved_at": "2026-12-11T23:17:38.406095+00:00",
+  "snapshot_id": "macrocurve-live-a1f46557ad80ef42",
+  "sources": [
+    {
+      "name": "CPIAUCSL",
+      "publisher": "Federal Reserve Bank of Philadelphia RTDSM",
+      "sha256": "d83439e6f95fd1e9751fad49da233d6e7d5d0aefd9fc87be4511c19c0ebe24f6",
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/cpiQvMd.xlsx",
+      "workbook": "cpiQvMd.xlsx"
+    },
+    {
+      "name": "UNRATE",
+      "publisher": "Federal Reserve Bank of Philadelphia RTDSM",
+      "sha256": "6d71ed02af7c0615104702115554c99f52e470a022c461b6acb56d5c8c5c4072",
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/rucQvMd.xlsx",
+      "workbook": "rucQvMd.xlsx"
+    },
+    {
+      "name": "PAYEMS",
+      "publisher": "Federal Reserve Bank of Philadelphia RTDSM",
+      "sha256": "2c12e798f5665982d7eccdb180aee3d73b77f95e1d4c642abc542ea35898b519",
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/employMvMd.xlsx",
+      "workbook": "employMvMd.xlsx"
+    },
+    {
+      "name": "PCEPILFE",
+      "publisher": "Federal Reserve Bank of Philadelphia RTDSM",
+      "sha256": "7685ca03f364ac3ec0cf23045c96d68c2d7dba03fee515f28dfc8e7d2d010574",
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/pconxMvQd.xlsx",
+      "workbook": "pconxMvQd.xlsx"
+    },
+    {
+      "name": "GDPC1",
+      "publisher": "Federal Reserve Bank of Philadelphia RTDSM",
+      "sha256": "0e56c98420f66bb9b317665fe64d7fcbacf93dc2fa770c9e17ab491f57a1757f",
+      "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Surveys-And-Data/real-time-data/data-files/xlsx/routputMvQd.xlsx",
+      "workbook": "routputMvQd.xlsx"
+    },
+    {
+      "name": "FOMC calendar 1994",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "0faea7f44c81ca027cd1fc2fb69168280df22474f8bc0ef9b892a883aa7cf465",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical1994.htm"
+    },
+    {
+      "name": "FOMC calendar 1995",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "5623078fbdb201c12a05ecc8373c0380e4ba214f0879c466ccabf43010a2a8c2",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical1995.htm"
+    },
+    {
+      "name": "FOMC calendar 1996",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "79aa2e245b697f05e8c942f51159024561f78c423519b315777bed343b1453a7",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical1996.htm"
+    },
+    {
+      "name": "FOMC calendar 1997",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "8eb72570c594e197f0d416805075f7e2a2cae591a72c401a9f17b45a48b068f7",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical1997.htm"
+    },
+    {
+      "name": "FOMC calendar 1998",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "8d006fcc4174866b03664107b4774d11363178952c069555b7eae8e8cb186712",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical1998.htm"
+    },
+    {
+      "name": "FOMC calendar 1999",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "8d563c34ccb4609110a1ba0e4f04965161b5edeeaab4c9c6b530adba2c59995a",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical1999.htm"
+    },
+    {
+      "name": "FOMC calendar 2000",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "cf0bdf2227cb26bc183a75faeebb66d5f39b12899ef35279e3d5733ebc572582",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2000.htm"
+    },
+    {
+      "name": "FOMC calendar 2001",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "e0f53cbc141c7c95aa76b28d9244786250c89745ee351fbd736461f7021b0d63",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2001.htm"
+    },
+    {
+      "name": "FOMC calendar 2002",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "80c24b0a5e291c5459ab1cb29333027306c1acb3d508ea44baa9f267a7e14477",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2002.htm"
+    },
+    {
+      "name": "FOMC calendar 2003",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "59b456262abb3a1e9d825d36207c5723d0192ae2f1ccad399573d37b97917c70",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2003.htm"
+    },
+    {
+      "name": "FOMC calendar 2004",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "b781446191b176691111da07f52e286abd3cd499e97e7b844130ca8fb04c5718",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2004.htm"
+    },
+    {
+      "name": "FOMC calendar 2005",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "26b87c99189bd2ff0ad91819510a90a9c47812f6b1e5c78bc8870735fc23cc63",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2005.htm"
+    },
+    {
+      "name": "FOMC calendar 2006",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "e57ac76aaf6b2e9b9a78008470cc0690e0293853fe9423e9c4e30421ec2319e3",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2006.htm"
+    },
+    {
+      "name": "FOMC calendar 2007",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "5939daee713c3c43b90965e28326fcf09358a22983d026091cb2411a672e12db",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2007.htm"
+    },
+    {
+      "name": "FOMC calendar 2008",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "defaf34e76a705d38f5317cd2c71df716d2282106b2e195191e316877f206198",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm"
+    },
+    {
+      "name": "FOMC calendar 2009",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "9d772f583781b0023154c73c701eb232e333ae6e6cdbb1eec9be0029f80c0508",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2009.htm"
+    },
+    {
+      "name": "FOMC calendar 2010",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "60f9a69dba53fde1ea0bed1275aaa29fb98db2bd2fed64ecba67d2b87f502e46",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2010.htm"
+    },
+    {
+      "name": "FOMC calendar 2011",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "db2c7aa4f2a98d0963691afd958d1eb97376a2977e8ee09c0bd0cb95c0f8bb8e",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2011.htm"
+    },
+    {
+      "name": "FOMC calendar 2012",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "18baf707c8436b5fa64bd511d094d996c73ec480ff34cb0457542136074d66bb",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2012.htm"
+    },
+    {
+      "name": "FOMC calendar 2013",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "5904ceabd5eae433a9b20152ed20f5c955f60c74e4435b87032a9945a69bcc24",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm"
+    },
+    {
+      "name": "FOMC calendar 2014",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "b477651391bdf4365ca11d32cf5970fd7683560074d54c391f5ea59c44c98f17",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm"
+    },
+    {
+      "name": "FOMC calendar 2015",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "efa188f4b160b76ecba0323d003df4344ac2bd54dd4faddbbafa9e310069d001",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm"
+    },
+    {
+      "name": "FOMC calendar 2016",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "779e4e0829c8f1d37f56ab56ef190ab2d16b7193f0129093dfac94bf01e5cc54",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm"
+    },
+    {
+      "name": "FOMC calendar 2017",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "cc4578b21fb88683a8ade1d0fa98ea03cc2b248e837e37e6c1be63217dd1d72f",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm"
+    },
+    {
+      "name": "FOMC calendar 2018",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "64631ebc13303ced78da94c084ccd53d5ce9d15cf478bcdf9be71b9c7c115b09",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm"
+    },
+    {
+      "name": "FOMC calendar 2019",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "d9588e0b0cd2b1aba5bf15146e2d5992870e7ceedea3b922a40571a062fc2394",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm"
+    },
+    {
+      "name": "FOMC calendar 2020",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "6a9c33bbb9c000bc061a216cb0a207a9f4d2a351e7c265422f98559fd927716c",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm"
+    },
+    {
+      "name": "FOMC current calendar",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "sha256": "72d04f1d100d5f2f3b8e1e4b76169992aa2df547e342d5fb5e039635d13b5fdf",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "name": "Federal funds target range and effective rate",
+      "publisher": "Federal Reserve Bank of St. Louis FRED",
+      "sha256": "6381819c5f424e4d5fafaa11cbd5aa4e0b7c2daa15babfaa94889d4d72e1a283",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL,DFEDTARU,DFEDTAR,DFF"
+    },
+    {
+      "name": "Daily Treasury Par Yield Curve Rates 1990-2024",
+      "publisher": "U.S. Department of the Treasury",
+      "sha256": "258a594eb64e9d21d9e8574b0b8580b0a5230dce56bb284ec6aa49a9a260897f",
+      "url": "https://home.treasury.gov/system/files/276/yield-curve-rates-1990-2024.csv"
+    }
+  ]
+}

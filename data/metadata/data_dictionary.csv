@@ -1,0 +1,27 @@
+feature,source,series_code,native_frequency,units,seasonal_adjustment,observation_date,release_date_treatment,transformation,missing_data_policy
+inflation_yoy,FRED/ALFRED,CPIAUCSL,monthly,percent,seasonally adjusted,reference month,latest vintage released before cutoff,100*(index/index_12m-1),missing until 12 prior released months exist
+inflation_3m_ann,FRED/ALFRED,CPIAUCSL,monthly,percent annualized,seasonally adjusted,reference month,latest vintage released before cutoff,100*((index/index_3m)^4-1),missing until 3 prior released months exist
+inflation_gap_2pct,FRED/ALFRED,CPIAUCSL,monthly,percentage points,seasonally adjusted,reference month,latest vintage released before cutoff,inflation_yoy-2,no extra imputation
+core_pce_yoy,FRED/ALFRED,PCEPILFE,monthly,percent,seasonally adjusted,reference month,latest vintage released before cutoff,12-month percent change,optional when unavailable
+unemployment_rate,FRED/ALFRED or BLS,UNRATE / LNS14000000,monthly,percent,seasonally adjusted,reference month,latest vintage released before cutoff,latest level,no forward fill beyond known release
+unemployment_3m_change,FRED/ALFRED or BLS,UNRATE / LNS14000000,monthly,percentage points,seasonally adjusted,reference month,latest vintage released before cutoff,current minus three-month-prior level,missing until lag exists
+payroll_1m_change,FRED/ALFRED or BLS,PAYEMS / CES0000000001,monthly,thousands of persons,seasonally adjusted,reference month,latest vintage released before cutoff,first difference,missing until prior month exists
+payroll_3m_avg_change,FRED/ALFRED or BLS,PAYEMS / CES0000000001,monthly,thousands of persons,seasonally adjusted,reference month,latest vintage released before cutoff,mean of latest three first differences,uses available history only after minimum lag
+real_gdp_growth,FRED/ALFRED or BEA,GDPC1 / NIPA,quarterly,percent annualized,seasonally adjusted annual rate,reference quarter,estimate released before cutoff,annualized quarter-over-quarter growth,missing before two released quarters
+effective_policy_rate,FRED,DFF,daily,percent,not seasonally adjusted,calendar date,latest observation released before cutoff,latest level,no same-day post-decision value
+yield_2y,U.S. Treasury,2-year par yield,business daily,percent,not applicable,market date,latest prior market close,exact published maturity,never interpolate a missing maturity
+yield_10y,U.S. Treasury,10-year par yield,business daily,percent,not applicable,market date,latest prior market close,exact published maturity,never interpolate a missing maturity
+spread_2s10s,U.S. Treasury,2Y and 10Y,business daily,percentage points,not applicable,market date,latest prior market close,10Y-2Y,missing if either maturity is unavailable
+spread_3m10y,U.S. Treasury,3M and 10Y,business daily,percentage points,not applicable,market date,latest prior market close,10Y-3M,missing if either maturity is unavailable
+curve_level,U.S. Treasury,available par-yield maturities,business daily,percent,not applicable,market date,latest prior market close,Nelson-Siegel beta level,fit requires at least four observed maturities
+curve_slope,U.S. Treasury,available par-yield maturities,business daily,percent,not applicable,market date,latest prior market close,Nelson-Siegel beta slope,fit requires at least four observed maturities
+curve_curvature,U.S. Treasury,available par-yield maturities,business daily,percent,not applicable,market date,latest prior market close,Nelson-Siegel beta curvature,fit requires at least four observed maturities
+yield_momentum_5d,U.S. Treasury,2-year par yield,business daily,basis points,not applicable,market date,latest prior market close,5-business-day change,missing until lag exists
+yield_momentum_20d,U.S. Treasury,2-year par yield,business daily,basis points,not applicable,market date,latest prior market close,20-business-day change,missing until lag exists
+yield_volatility_20d,U.S. Treasury,2-year par yield,business daily,basis points,not applicable,market date,latest prior market close,standard deviation of daily changes over 20 days,missing until adequate history exists
+days_since_previous_meeting,Federal Reserve,FOMC decision dates,event,days,not applicable,decision date,canonical event calendar,current decision minus prior decision,missing for first event
+target_action_class,Federal Reserve,target-range midpoint,event,cut/hold/hike,not applicable,decision date,outcome enters training only after decision,sign of midpoint change,never imputed
+yield_2y_change_bp,U.S. Treasury,2-year par yield,business daily,basis points,not applicable,target horizon,treated only as future outcome,20-business-day yield change,drop row if horizon unavailable
+yield_10y_change_bp,U.S. Treasury,10-year par yield,business daily,basis points,not applicable,target horizon,treated only as future outcome,20-business-day yield change,drop row if horizon unavailable
+spread_2s10s_change_bp,U.S. Treasury,2Y and 10Y,business daily,basis points,not applicable,target horizon,treated only as future outcome,20-business-day spread change,drop row if horizon unavailable
+

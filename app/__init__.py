@@ -1,0 +1,1 @@
+"""MacroCurve Atlas dashboard package."""

@@ -1,0 +1,17 @@
+{
+  "audit_rows": 1715283,
+  "checked_at": "2026-12-11T23:19:24.786169+00:00",
+  "checks": {
+    "chronological_meetings": true,
+    "dataset_is_real": true,
+    "macro_releases_before_cutoff": true,
+    "no_duplicate_meeting_rows": true,
+    "policy_probabilities_sum_to_one": true,
+    "training_precedes_forecast:policy_folds": true,
+    "training_precedes_forecast:yield_folds": true,
+    "treasury_predictors_before_decision": true,
+    "yield_targets_after_decision": true
+  },
+  "meeting_rows": 256,
+  "passed": true
+}

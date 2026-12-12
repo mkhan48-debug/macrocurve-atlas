@@ -1,0 +1,30 @@
+fred:
+  effective_federal_funds_rate:
+    series_id: DFF
+    frequency: daily
+    units: percent
+  cpi_all_items:
+    series_id: CPIAUCSL
+    frequency: monthly
+    units: index_1982_1984_100
+  unemployment_rate:
+    series_id: UNRATE
+    frequency: monthly
+    units: percent
+  nonfarm_payrolls:
+    series_id: PAYEMS
+    frequency: monthly
+    units: thousands_of_persons
+  core_pce_price_index:
+    series_id: PCEPILFE
+    frequency: monthly
+    units: index_2017_100
+  real_gdp:
+    series_id: GDPC1
+    frequency: quarterly
+    units: billions_chained_2017_dollars
+
+treasury:
+  maturities_months: [1, 3, 6, 12, 24, 36, 60, 84, 120, 240, 360]
+  primary_model_maturities_months: [3, 24, 60, 120, 360]
+

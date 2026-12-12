@@ -1,0 +1,453 @@
+{
+  "environment": {
+    "created_at": "2026-12-11T23:19:24.571075+00:00",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.16"
+  },
+  "runs": [
+    {
+      "created_at": "2026-12-11T23:19:24.406379+00:00",
+      "data_snapshot_id": "macrocurve-live-a1f46557ad80ef42",
+      "feature_set": [
+        "inflation_yoy",
+        "inflation_3m_ann",
+        "inflation_gap_2pct",
+        "unemployment_rate",
+        "unemployment_3m_change",
+        "payroll_3m_avg_change",
+        "real_gdp_growth",
+        "effective_policy_rate",
+        "policy_target_mid_before",
+        "previous_action_bps",
+        "yield_2y",
+        "yield_10y",
+        "spread_2s10s",
+        "spread_3m10y",
+        "curve_level",
+        "curve_slope",
+        "curve_curvature",
+        "yield_momentum_5d",
+        "yield_momentum_20d",
+        "yield_volatility_20d",
+        "days_since_previous_meeting"
+      ],
+      "git_commit": "da6fbf6b4fd063753f5786d0c48f6597bb7a06f1",
+      "hyperparameters": {
+        "min_train_size": 60,
+        "walk_forward": "expanding"
+      },
+      "metrics": {
+        "balanced_accuracy": 0.3636363636363636,
+        "brier": 0.720582705634134,
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            10,
+            1
+          ]
+        ],
+        "expected_calibration_error": 0.3156500623680686,
+        "labels": [
+          "cut",
+          "hold",
+          "hike"
+        ],
+        "log_loss": 3.9391703481700397,
+        "macro_f1": 0.25757575757575757,
+        "n_observations": 24,
+        "per_class_recall": {
+          "cut": 0.0,
+          "hike": 0.09090909090909091,
+          "hold": 1.0
+        }
+      },
+      "model_name": "full_logistic",
+      "random_seed": 42,
+      "retrieval_date": "2026-12-11",
+      "test_end": "2024-12-18T00:00:00",
+      "test_start": "2022-01-01T00:00:00",
+      "train_end": "2015-12-31T00:00:00",
+      "validation_end": "2021-12-31T00:00:00"
+    },
+    {
+      "created_at": "2026-12-11T23:19:24.440446+00:00",
+      "data_snapshot_id": "macrocurve-live-a1f46557ad80ef42",
+      "feature_set": [
+        "inflation_yoy",
+        "inflation_3m_ann",
+        "inflation_gap_2pct",
+        "unemployment_rate",
+        "unemployment_3m_change",
+        "payroll_3m_avg_change",
+        "real_gdp_growth",
+        "effective_policy_rate",
+        "policy_target_mid_before",
+        "previous_action_bps",
+        "yield_2y",
+        "yield_10y",
+        "spread_2s10s",
+        "spread_3m10y",
+        "curve_level",
+        "curve_slope",
+        "curve_curvature",
+        "yield_momentum_5d",
+        "yield_momentum_20d",
+        "yield_volatility_20d",
+        "days_since_previous_meeting"
+      ],
+      "git_commit": "da6fbf6b4fd063753f5786d0c48f6597bb7a06f1",
+      "hyperparameters": {
+        "min_train_size": 60,
+        "walk_forward": "expanding"
+      },
+      "metrics": {
+        "balanced_accuracy": 0.7313131313131315,
+        "brier": 0.38481685233289187,
+        "confusion_matrix": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            0,
+            3,
+            8
+          ]
+        ],
+        "expected_calibration_error": 0.22327188934631886,
+        "labels": [
+          "cut",
+          "hold",
+          "hike"
+        ],
+        "log_loss": 0.704092398971846,
+        "macro_f1": 0.7313131313131315,
+        "n_observations": 24,
+        "per_class_recall": {
+          "cut": 0.6666666666666666,
+          "hike": 0.7272727272727273,
+          "hold": 0.8
+        }
+      },
+      "model_name": "gradient_boosting",
+      "random_seed": 42,
+      "retrieval_date": "2026-12-11",
+      "test_end": "2024-12-18T00:00:00",
+      "test_start": "2022-01-01T00:00:00",
+      "train_end": "2015-12-31T00:00:00",
+      "validation_end": "2021-12-31T00:00:00"
+    },
+    {
+      "created_at": "2026-12-11T23:19:24.468132+00:00",
+      "data_snapshot_id": "macrocurve-live-a1f46557ad80ef42",
+      "feature_set": [
+        "inflation_yoy",
+        "inflation_3m_ann",
+        "inflation_gap_2pct",
+        "unemployment_rate",
+        "unemployment_3m_change",
+        "payroll_3m_avg_change",
+        "real_gdp_growth",
+        "effective_policy_rate",
+        "policy_target_mid_before",
+        "previous_action_bps",
+        "yield_2y",
+        "yield_10y",
+        "spread_2s10s",
+        "spread_3m10y",
+        "curve_level",
+        "curve_slope",
+        "curve_curvature",
+        "yield_momentum_5d",
+        "yield_momentum_20d",
+        "yield_volatility_20d",
+        "days_since_previous_meeting"
+      ],
+      "git_commit": "da6fbf6b4fd063753f5786d0c48f6597bb7a06f1",
+      "hyperparameters": {
+        "min_train_size": 60,
+        "walk_forward": "expanding"
+      },
+      "metrics": {
+        "balanced_accuracy": 0.2636363636363636,
+        "brier": 0.7889461790146477,
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            7,
+            3
+          ],
+          [
+            0,
+            10,
+            1
+          ]
+        ],
+        "expected_calibration_error": 0.3033803305749924,
+        "labels": [
+          "cut",
+          "hold",
+          "hike"
+        ],
+        "log_loss": 3.8364886683273767,
+        "macro_f1": 0.19999999999999998,
+        "n_observations": 24,
+        "per_class_recall": {
+          "cut": 0.0,
+          "hike": 0.09090909090909091,
+          "hold": 0.7
+        }
+      },
+      "model_name": "macro_only_logistic",
+      "random_seed": 42,
+      "retrieval_date": "2026-12-11",
+      "test_end": "2024-12-18T00:00:00",
+      "test_start": "2022-01-01T00:00:00",
+      "train_end": "2015-12-31T00:00:00",
+      "validation_end": "2021-12-31T00:00:00"
+    },
+    {
+      "created_at": "2026-12-11T23:19:24.492245+00:00",
+      "data_snapshot_id": "macrocurve-live-a1f46557ad80ef42",
+      "feature_set": [
+        "inflation_yoy",
+        "inflation_3m_ann",
+        "inflation_gap_2pct",
+        "unemployment_rate",
+        "unemployment_3m_change",
+        "payroll_3m_avg_change",
+        "real_gdp_growth",
+        "effective_policy_rate",
+        "policy_target_mid_before",
+        "previous_action_bps",
+        "yield_2y",
+        "yield_10y",
+        "spread_2s10s",
+        "spread_3m10y",
+        "curve_level",
+        "curve_slope",
+        "curve_curvature",
+        "yield_momentum_5d",
+        "yield_momentum_20d",
+        "yield_volatility_20d",
+        "days_since_previous_meeting"
+      ],
+      "git_commit": "da6fbf6b4fd063753f5786d0c48f6597bb7a06f1",
+      "hyperparameters": {
+        "min_train_size": 60,
+        "walk_forward": "expanding"
+      },
+      "metrics": {
+        "balanced_accuracy": 0.3333333333333333,
+        "brier": 0.7415922905045468,
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            11,
+            0
+          ]
+        ],
+        "expected_calibration_error": 0.24726794712601968,
+        "labels": [
+          "cut",
+          "hold",
+          "hike"
+        ],
+        "log_loss": 1.1856937574821418,
+        "macro_f1": 0.19607843137254902,
+        "n_observations": 24,
+        "per_class_recall": {
+          "cut": 0.0,
+          "hike": 0.0,
+          "hold": 1.0
+        }
+      },
+      "model_name": "majority_baseline",
+      "random_seed": 42,
+      "retrieval_date": "2026-12-11",
+      "test_end": "2024-12-18T00:00:00",
+      "test_start": "2022-01-01T00:00:00",
+      "train_end": "2015-12-31T00:00:00",
+      "validation_end": "2021-12-31T00:00:00"
+    },
+    {
+      "created_at": "2026-12-11T23:19:24.515659+00:00",
+      "data_snapshot_id": "macrocurve-live-a1f46557ad80ef42",
+      "feature_set": [
+        "inflation_yoy",
+        "inflation_3m_ann",
+        "inflation_gap_2pct",
+        "unemployment_rate",
+        "unemployment_3m_change",
+        "payroll_3m_avg_change",
+        "real_gdp_growth",
+        "effective_policy_rate",
+        "policy_target_mid_before",
+        "previous_action_bps",
+        "yield_2y",
+        "yield_10y",
+        "spread_2s10s",
+        "spread_3m10y",
+        "curve_level",
+        "curve_slope",
+        "curve_curvature",
+        "yield_momentum_5d",
+        "yield_momentum_20d",
+        "yield_volatility_20d",
+        "days_since_previous_meeting"
+      ],
+      "git_commit": "da6fbf6b4fd063753f5786d0c48f6597bb7a06f1",
+      "hyperparameters": {
+        "min_train_size": 60,
+        "walk_forward": "expanding"
+      },
+      "metrics": {
+        "balanced_accuracy": 0.7616161616161617,
+        "brier": 0.4166666666666667,
+        "confusion_matrix": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            8,
+            2
+          ],
+          [
+            0,
+            2,
+            9
+          ]
+        ],
+        "expected_calibration_error": 0.20833333333333337,
+        "labels": [
+          "cut",
+          "hold",
+          "hike"
+        ],
+        "log_loss": 7.195578415606392,
+        "macro_f1": 0.7933621933621934,
+        "n_observations": 24,
+        "per_class_recall": {
+          "cut": 0.6666666666666666,
+          "hike": 0.8181818181818182,
+          "hold": 0.8
+        }
+      },
+      "model_name": "previous_action_baseline",
+      "random_seed": 42,
+      "retrieval_date": "2026-12-11",
+      "test_end": "2024-12-18T00:00:00",
+      "test_start": "2022-01-01T00:00:00",
+      "train_end": "2015-12-31T00:00:00",
+      "validation_end": "2021-12-31T00:00:00"
+    },
+    {
+      "created_at": "2026-12-11T23:19:24.539789+00:00",
+      "data_snapshot_id": "macrocurve-live-a1f46557ad80ef42",
+      "feature_set": [
+        "inflation_yoy",
+        "inflation_3m_ann",
+        "inflation_gap_2pct",
+        "unemployment_rate",
+        "unemployment_3m_change",
+        "payroll_3m_avg_change",
+        "real_gdp_growth",
+        "effective_policy_rate",
+        "policy_target_mid_before",
+        "previous_action_bps",
+        "yield_2y",
+        "yield_10y",
+        "spread_2s10s",
+        "spread_3m10y",
+        "curve_level",
+        "curve_slope",
+        "curve_curvature",
+        "yield_momentum_5d",
+        "yield_momentum_20d",
+        "yield_volatility_20d",
+        "days_since_previous_meeting"
+      ],
+      "git_commit": "da6fbf6b4fd063753f5786d0c48f6597bb7a06f1",
+      "hyperparameters": {
+        "min_train_size": 60,
+        "walk_forward": "expanding"
+      },
+      "metrics": {
+        "balanced_accuracy": 0.3393939393939394,
+        "brier": 0.6443061832246806,
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            2,
+            8
+          ],
+          [
+            1,
+            1,
+            9
+          ]
+        ],
+        "expected_calibration_error": 0.31123649457745944,
+        "labels": [
+          "cut",
+          "hold",
+          "hike"
+        ],
+        "log_loss": 3.7648072899143035,
+        "macro_f1": 0.2976190476190476,
+        "n_observations": 24,
+        "per_class_recall": {
+          "cut": 0.0,
+          "hike": 0.8181818181818182,
+          "hold": 0.2
+        }
+      },
+      "model_name": "yield_only_logistic",
+      "random_seed": 42,
+      "retrieval_date": "2026-12-11",
+      "test_end": "2024-12-18T00:00:00",
+      "test_start": "2022-01-01T00:00:00",
+      "train_end": "2015-12-31T00:00:00",
+      "validation_end": "2021-12-31T00:00:00"
+    }
+  ]
+}

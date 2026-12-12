@@ -1,0 +1,17 @@
+random_seed: 42
+classification:
+  target: target_action_class
+  primary_model: multinomial_logistic
+  regularization_grid: [0.01, 0.1, 1.0, 10.0]
+  calibrate_probabilities: true
+regression:
+  primary_horizon_business_days: 20
+  targets: [yield_2y_change_bp, yield_10y_change_bp, spread_2s10s_change_bp]
+  primary_model: ridge
+  alpha_grid: [0.01, 0.1, 1.0, 10.0, 100.0]
+  interval_nominal_coverage: 0.8
+feature_sets:
+  yield_only: [yield_2y, yield_10y, spread_2s10s, spread_3m10y, curve_level, curve_slope, curve_curvature, yield_momentum_5d, yield_momentum_20d, yield_volatility_20d]
+  macro_only: [inflation_yoy, inflation_3m_ann, inflation_gap_2pct, unemployment_rate, unemployment_3m_change, payroll_3m_avg_change, real_gdp_growth, effective_policy_rate]
+  full: [inflation_yoy, inflation_3m_ann, inflation_gap_2pct, unemployment_rate, unemployment_3m_change, payroll_3m_avg_change, real_gdp_growth, effective_policy_rate, policy_target_mid_before, previous_action_bps, yield_2y, yield_10y, spread_2s10s, spread_3m10y, curve_level, curve_slope, curve_curvature, yield_momentum_5d, yield_momentum_20d, yield_volatility_20d, days_since_previous_meeting]
+

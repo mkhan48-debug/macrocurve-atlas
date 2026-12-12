@@ -411,6 +411,7 @@ def build_demo_features(paths: ProjectPaths | None = None) -> pd.DataFrame:
     events = pd.read_csv(
         required[2], parse_dates=["decision_date", "meeting_start_date", "meeting_end_date"]
     )
+    events["previous_action_bps"] = events["action_bps"].shift(1).fillna(0.0)
     factors = pd.read_csv(required[3], parse_dates=["date"]).set_index("date").sort_index()
     curve_wide = _curve_wide(curve)
     rows: list[dict[str, object]] = []
@@ -513,6 +514,8 @@ def build_demo_features(paths: ProjectPaths | None = None) -> pd.DataFrame:
                 "payroll_3m_avg_change": float(np.nanmean(payroll_changes)),
                 "real_gdp_growth": float(gdp.iloc[-1]["value"]) if not gdp.empty else np.nan,
                 "effective_policy_rate": float(dff.iloc[-1]["value"]) if not dff.empty else np.nan,
+                "policy_target_mid_before": float(event.target_mid_before),
+                "previous_action_bps": float(event.previous_action_bps),
                 "yield_2y": y2,
                 "yield_10y": y10,
                 "spread_2s10s": y10 - y2,
